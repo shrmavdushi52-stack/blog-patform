@@ -1,0 +1,21 @@
+.reward-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 1000;
+}
+
+.reward-content {
+  background: #222;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  border: 4px solid #f8f8f8;
+}
